@@ -9,19 +9,23 @@ import com.unpri.charactermanager.model.CharacterType;
 public final class AppTheme {
 
     // Palet warna (Minimal 3 warna)
-    public static final Color BG_MAIN    = Color.decode("#13131f"); 
-    public static final Color TEXT_MAIN  = Color.decode("#dfe6e9"); 
-    public static final Color TEXT_LIGHT = Color.WHITE;             
-    public static final Color GOLD       = Color.decode("#fdcb6e"); 
+    public static final Color BG_MAIN    = Color.decode("#13131f");
+    public static final Color BG_STATUS  = Color.decode("#1b1b2b");
+    public static final Color TEXT_MAIN  = Color.decode("#dfe6e9");
+    public static final Color TEXT_LIGHT = Color.WHITE;
+    public static final Color TEXT_MUTED = Color.decode("#a0a0b8");
+    public static final Color GOLD       = Color.decode("#fdcb6e");
+    public static final Color ERROR      = Color.decode("#ff7675");
+    public static final Color SUCCESS    = Color.decode("#55efc4");
 
     // Font (Minimal 3 font)
-    public static final Font FONT_TITLE = new Font("SansSerif", Font.BOLD, 22);   
-    public static final Font FONT_BODY  = new Font("SansSerif", Font.PLAIN, 14);  
-    public static final Font FONT_MONO  = new Font("Monospaced", Font.PLAIN, 13); 
+    public static final Font FONT_TITLE = new Font("SansSerif", Font.BOLD, 22);
+    public static final Font FONT_BODY  = new Font("SansSerif", Font.PLAIN, 14);
+    public static final Font FONT_MONO  = new Font("Monospaced", Font.PLAIN, 13);
 
     // Border (Minimal 1 border)
     public static final Border CARD_BORDER =
-            BorderFactory.createEmptyBorder(8, 12, 8, 12); 
+            BorderFactory.createEmptyBorder(8, 12, 8, 12);
 
     private AppTheme() { }
 
@@ -30,7 +34,7 @@ public final class AppTheme {
             case WARRIOR: return Color.decode("#d63031"); // merah
             case MAGE:    return Color.decode("#0984e3"); // biru
             case ARCHER:  return Color.decode("#00b894"); // hijau
-            default:      return Color.GRAY;              
+            default:      return Color.GRAY;
         }
     }
 
