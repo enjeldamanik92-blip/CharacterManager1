@@ -32,6 +32,7 @@ public class Main {
             "Lancelot", CharacterType.WARRIOR, 3
         );
 
+        
         hero.setMana(100);
 
         System.out.println("Detail Karakter: " + hero);

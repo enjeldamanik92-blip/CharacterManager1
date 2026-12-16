@@ -9,4 +9,5 @@ public enum CharacterType {
     ARCHER,
     HEALER
     
+    
 }
