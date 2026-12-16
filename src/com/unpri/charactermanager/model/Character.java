@@ -120,6 +120,7 @@ public class Character {
         return 10 + (level * 5);
     }
 
+    
     // ===== TOSTRING =====
     @Override
     public String toString() {

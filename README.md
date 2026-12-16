@@ -58,5 +58,4 @@ Screenshot berikut menunjukkan hasil eksekusi program, termasuk pembuatan karakt
 ## Analisis Desain dan Ekosistem Java
 
 Dokumen Google Docs:
-
 [Analisis Desain dan Ekosistem Java — Bagian D](https://docs.google.com/document/d/19T4n3qzMlhNy5V8FJWgQloE7HPpD3xlkHR6aPO7LSzE/edit?usp=sharing)
