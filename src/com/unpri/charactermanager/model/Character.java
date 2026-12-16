@@ -1,3 +1,4 @@
+
 package com.unpri.charactermanager.model;
 
 /**
@@ -20,53 +21,86 @@ public class Character {
         this.type = type;
         this.level = level;
         this.hitPoints = calculateBaseHP();
-        this.mana = calculateBaseMana();
+        setMana(calculateBaseMana());
         this.attackPower = calculateBaseAttack();
     }
 
-    // ===== CONSTRUCTOR 2: Untuk Memuat Data dari Database =====
-    public Character(int id, String name, CharacterType type, int level, int hitPoints, int mana, int attackPower) {
+    // ===== CONSTRUCTOR 2: Untuk Memuat Data =====
+    public Character(int id, String name, CharacterType type,
+                     int level, int hitPoints, int mana,
+                     int attackPower) {
         this.id = id;
         this.name = name;
         this.type = type;
         this.level = level;
         this.hitPoints = hitPoints;
-        this.mana = mana;
+        setMana(mana);
         this.attackPower = attackPower;
     }
 
-    // ===== GETTER & SETTER DENGAN VALIDASI =====
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+    // ===== GETTER DAN SETTER =====
+    public int getId() {
+        return id;
+    }
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
+    public void setId(int id) {
+        this.id = id;
+    }
 
-    public CharacterType getType() { return type; }
-    public void setType(CharacterType type) { this.type = type; }
+    public String getName() {
+        return name;
+    }
 
-    public int getLevel() { return level; }
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public CharacterType getType() {
+        return type;
+    }
+
+    public void setType(CharacterType type) {
+        this.type = type;
+    }
+
+    public int getLevel() {
+        return level;
+    }
+
     public void setLevel(int level) {
         if (level < 1) {
-            throw new IllegalArgumentException("Level minimal adalah 1");
+            throw new IllegalArgumentException(
+                "Level minimal adalah 1"
+            );
         }
+
         this.level = level;
         this.hitPoints = calculateBaseHP();
-        this.mana = calculateBaseMana();
+        setMana(calculateBaseMana());
         this.attackPower = calculateBaseAttack();
     }
 
-    public int getHitPoints() { return hitPoints; }
+    public int getHitPoints() {
+        return hitPoints;
+    }
 
-    public int getMana() { return mana; }
+    public int getMana() {
+        return mana;
+    }
+
     public void setMana(int mana) {
         if (mana < 0) {
-            throw new IllegalArgumentException("Mana tidak boleh negatif!");
+            throw new IllegalArgumentException(
+                "Mana tidak boleh negatif!"
+            );
         }
+
         this.mana = mana;
     }
 
-    public int getAttackPower() { return attackPower; }
+    public int getAttackPower() {
+        return attackPower;
+    }
 
     // ===== METHOD BISNIS =====
     public boolean isAlive() {
@@ -86,7 +120,7 @@ public class Character {
         return 10 + (level * 5);
     }
 
-    // ===== TOSTRING() =====
+    // ===== TOSTRING =====
     @Override
     public String toString() {
         return "Character{id=" + id +

@@ -1,14 +1,25 @@
+
 # Character Manager — TP3 (Java Visual SIH-6406)
+
+## Identitas Mahasiswa
+
+- **Nama Lengkap:** Enjel Srimelda Damanik
+- **NIM:** 253303621267
+- **Program Studi:** Sistem Informasi
+- **Mata Kuliah:** Java Visual SIH-6406
 
 ## Deskripsi
 
-Character Manager merupakan program sederhana berbasis Java untuk mengelola karakter. Program ini menerapkan konsep Object-Oriented Programming (OOP), seperti encapsulation, constructor, dan enum. Program ini memiliki fitur level up, pengelolaan mana, serta pemeriksaan kondisi hidup karakter menggunakan method `isAlive()`.
+Character Manager merupakan program sederhana berbasis Java untuk mengelola karakter. Program ini menerapkan konsep Object-Oriented Programming (OOP), khususnya encapsulation, constructor, dan enum.
 
-## Screenshot Output Program
+Program memiliki fitur untuk membuat karakter, menaikkan level, mengelola mana, serta memeriksa kondisi hidup karakter menggunakan method `isAlive()`.
 
-Screenshot berikut menunjukkan hasil eksekusi program, termasuk fitur level up, mana, dan `isAlive()`.
+## Teknologi yang Digunakan
 
-![Output Character Manager](screenshots/output.png)
+- Java
+- Object-Oriented Programming (OOP)
+- Enum
+- Encapsulation
 
 ## Struktur Folder Project
 
@@ -29,20 +40,23 @@ CharacterManager/
 
 ## Fitur Program
 
-- Membuat objek karakter menggunakan dua constructor.
-- Menentukan jenis karakter menggunakan enum `CharacterType`.
-- Menghitung HP dan attack berdasarkan level.
-- Menaikkan level karakter menggunakan `setLevel()`.
-- Mengatur mana dengan validasi nilai negatif.
-- Memeriksa kondisi hidup karakter melalui `isAlive()`.
-- Menampilkan data karakter menggunakan `toString()`.
+1. Membuat objek karakter menggunakan dua constructor.
+2. Menentukan jenis karakter menggunakan enum `CharacterType`.
+3. Menghitung HP, mana, dan attack berdasarkan level.
+4. Menaikkan level karakter menggunakan `setLevel()`.
+5. Mengatur mana menggunakan `setMana()` dengan validasi nilai negatif.
+6. Mengambil nilai mana menggunakan `getMana()`.
+7. Memeriksa kondisi hidup karakter melalui `isAlive()`.
+8. Menampilkan informasi karakter menggunakan `toString()`.
 
-## Identitas Mahasiswa
+## Screenshot Output Program
 
-- Nama lengkap: [Enjel Srimelda Damanik]
-- NIM: [253303621267]
-- Mata kuliah: Java Visual SIH-6406
+Screenshot berikut menunjukkan hasil eksekusi program, termasuk pembuatan karakter, level up, pengaturan mana, validasi mana, dan pemeriksaan kondisi hidup karakter.
+
+![Output Character Manager](screenshots/output.png)
 
 ## Analisis Desain dan Ekosistem Java
 
-Dokumen Google Docs: [Tempelkan link Google Docs Bagian D di sini] (https://docs.google.com/document/d/1GdGIiooYlFPSR_MY_cIMAgw6LOZMwmrWbYD9XmSj52s/edit?usp=sharing)
+Dokumen Google Docs:
+
+[Analisis Desain dan Ekosistem Java — Bagian D](https://docs.google.com/document/d/19T4n3qzMlhNy5V8FJWgQloE7HPpD3xlkHR6aPO7LSzE/edit?usp=sharing)
